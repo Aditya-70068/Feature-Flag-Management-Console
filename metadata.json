@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Real-Time Feature Flag Console",
+  "description": "A modern, responsive console to manage feature flags. It allows creating, listing, and toggling flags with a sleek user interface built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
