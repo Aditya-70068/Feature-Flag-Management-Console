@@ -33,6 +33,12 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+      - name: Ensure backend lockfile exists
+        working-directory: ./backend
+        run: |
+          if [ ! -f package-lock.json ]; then
+            npm install --package-lock-only
+          fi
       
       - name: Setup Node.js
         uses: actions/setup-node@v4
